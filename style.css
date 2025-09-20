@@ -1,0 +1,73 @@
+/* Custom CSS for a more polished look */
+
+/* Body & Typography */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Light gray background for a clean feel */
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    overflow: hidden;
+    color: white; /* Text color on the background */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Adds a shadow for readability */
+    padding: 8rem 0; /* More vertical padding */
+}
+
+/* Adds a subtle overlay to the hero section */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(50, 60, 70, 0.8), rgba(30, 40, 50, 0.6));
+    z-index: 1;
+}
+
+.hero-section > * {
+    position: relative;
+    z-index: 2; /* Ensures content is above the overlay */
+}
+
+/* Customizing the Navbar */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Card Styling */
+.card {
+    border: none; /* Removes the default border */
+    border-radius: 12px; /* Smoother, rounded corners */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px); /* Lifts the card on hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* More prominent shadow on hover */
+}
+
+/* Button Styling */
+.btn-primary {
+    background-color: #007bff; /* A clean primary color */
+    border: none;
+    border-radius: 50px; /* Pill-shaped button */
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #212529;
+    padding: 2rem 0;
+    color: #adb5bd; /* Lighter gray text */
+    font-size: 0.9rem;
+}
